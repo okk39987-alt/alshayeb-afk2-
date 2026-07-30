@@ -13,8 +13,8 @@ const client = new Client({
 });
 
 // 📌 حط هنا أيدي الروم الصوتي اللي تبيه يدخله
-const VOICE_CHANNEL_ID = "حط_أيدي_الروم_الصوتي_هنا";
-const GUILD_ID = "حط_أيدي_السيرفر_هنا";
+const VOICE_CHANNEL_ID = "1480534113583628400";
+const GUILD_ID = "1402711345929130106";
 
 client.once('ready', async () => {
     console.log(`✅ البوت شغال باسم: ${client.user.tag}`);
@@ -32,7 +32,6 @@ client.once('ready', async () => {
             guildId: guild.id,
             adapterCreator: guild.voiceAdapterCreator,
             selfDeaf: true, // 🔇 يدفن نفسه (يعمل Deafen لنفسه) تلقائياً أول ما يدخل
-            selfMute: true  // 🎤 يكتم نفسه (Mute) تلقائياً
         });
 
         // الانتظار حتى يتم الاتصال بنجاح
