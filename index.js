@@ -13,7 +13,7 @@ const client = new Client({
 });
 
 // 📌 حط هنا أيدي الروم الصوتي اللي تبيه يدخله
-const VOICE_CHANNEL_ID = "1480534113583628400";
+const VOICE_CHANNEL_ID = "1532507015354650644";
 const GUILD_ID = "1402711345929130106";
 
 client.once('ready', async () => {
